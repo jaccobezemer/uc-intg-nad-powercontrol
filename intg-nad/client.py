@@ -11,7 +11,8 @@ class NADClient:
     """
     Async wrapper for NAD receiver telnet control.
 
-    Based on joopert/nad_receiver library.
+    Based on joopert/nad_receiver library (MIT License, Copyright (c) 2016 joopert,
+    see THIRD-PARTY-NOTICES.md).
     """
 
     def __init__(self, host: str, port: int = 23, timeout: int = 5):

@@ -74,9 +74,13 @@ git push origin v0.1.0
 
 ## License
 
-MPL-2.0 license
+Copyright 2025-2026 Jacco Bezemer. Licensed under the [Mozilla Public License 2.0](LICENSE).
+
+Parts are based on third-party code, see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+NAD is a trademark of its owner; this project is not affiliated with NAD.
 
 ## Credits
 
 Created by Jacco Bezemer
-Based on the nad_receiver library by joopert
+Based on the nad_receiver library by joopert (MIT License)

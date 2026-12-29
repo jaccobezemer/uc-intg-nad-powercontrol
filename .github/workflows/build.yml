@@ -58,6 +58,7 @@ jobs:
         mv artifacts/bin/intg-nad artifacts/bin/driver
         cp driver.json artifacts/
         cp NAD-logo.png artifacts/
+        cp LICENSE THIRD-PARTY-NOTICES.md artifacts/bin/
 
 
     - name: Create package

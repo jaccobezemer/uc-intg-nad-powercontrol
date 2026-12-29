@@ -49,3 +49,5 @@ artifacts/
 *.tar.gz
 *.spec
 
+# Third-party tool, local only
+RS232Test/
